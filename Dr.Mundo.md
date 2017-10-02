@@ -27,8 +27,7 @@ Mundo puede ser un tanque de diversión, ya que en realidad tiene una fase de la
 
 Otra cosa a tener en cuenta al jugar Mundo es que debe buildearse como un tanque lleno en cada juego, como Mundo realmente no escala con AP o AD muy bien; Él consigue un impulso AD decente de masoquismo (E) sin embargo, por lo que será la construcción de tanque completamente lleno cada juego.
 
-![Dr Mundo](act![](https://www.google.co.ve/imgres?imgurl=http%3A%2F%2Fddragon.leagueoflegends.com%2Fcdn%2Fimg%2Fchampion%2Fsplash%2FDrMundo_0.jpg&imgrefurl=http%3A%2F%2Fgameinfo.euw.leagueoflegends.com%2Fes%2Fgame-info%2Fchampions%2Fdrmundo%2F&docid=tNFZcGU1IumrfM&tbnid=jiYruMTGfQsdUM%3A&vet=10ahUKEwjq2P7_vNLWAhUK7iYKHQ2qBD0QMwg5KAAwAA..i&w=1215&h=717&bih=918&biw=1280&q=dr%20mundo&ved=0ahUKEwjq2P7_vNLWAhUK7iYKHQ2qBD0QMwg5KAAwAA&iact=mrc&u=8))
-
+![Dr.Mundo](https://www.google.co.ve/imgres?imgurl=http%3A%2F%2Fru.leagueoflegends.com%2Fsites%2Fdefault%2Ffiles%2Fstyles%2Fscale_xlarge%2Fpublic%2Fupload%2Fmundo-banner.jpg%3Fitok%3D6InDvtS6&imgrefurl=http%3A%2F%2Fru.leagueoflegends.com%2Fru%2Fnews%2Fchampions-skins%2Fcreative-spotlight%2Fsozdanie-bezumca&docid=xnmYV-Ihg08-QM&tbnid=ksRQKZOLA7VT0M%3A&vet=1&w=1280&h=720&bih=918&biw=1280&ved=0ahUKEwjOx9K8vdLWAhUB6SYKHc4dBIsQxiAIGigC&iact=c&ictx=1)
 
 
 
