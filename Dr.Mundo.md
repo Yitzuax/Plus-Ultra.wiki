@@ -16,8 +16,18 @@ Capa solar, Apariencia Espiritual, Armadura de Warmog, Cota de Espinas, Placa de
 
 Q: 1___3___5__7___9                                
 W: ______4________________________14__15____17__18  
-E: __2__________8___10___12___13                   
-R: _________6_________11_________________16         
+E: __2__________8___10____12___13                   
+R: _________6__________11_________________16
+
+Dr Mundo es un campeon que es peligroso, pero es facil de dominar a principios de la partida, asi que hay que saber como usarlo y enfrentarlo
+
+         Si te gusta jugar campeones como tanques duros, o simplemente disfrutar de tener la capacidad de ejecutar salvajemente en un campeón enemigo, entonces usted disfrutará jugando Dr.Mundo.
+
+Mundo puede ser un tanque de diversión, ya que en realidad tiene una fase de laning muy dominante en el nivel 6. Escala muy bien en el juego de mediados, y escala muy decentemente en el último juego. El volumen bruto y la rapidez que Mundo tiene de Sadismo (R) básicamente le permite simplemente ejecutar a ellos para toda la pelea, Su frase "Mundo va donde él quiere" resume esencialmente el campeón bastante bien.
+
+Otra cosa a tener en cuenta al jugar Mundo es que debe buildearse como un tanque lleno en cada juego, como Mundo realmente no escala con AP o AD muy bien; Él consigue un impulso AD decente de masoquismo (E) sin embargo, por lo que será la construcción de tanque completamente lleno cada juego.
+
+[Dr.Mundo](https://github.com/Yitzuax/Plus-Ultra/wiki/Dr.Mundo/_edit)
 
 
 
