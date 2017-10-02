@@ -31,6 +31,8 @@ Otra cosa a tener en cuenta al jugar Mundo es que debe buildearse como un tanque
 
 [Mobafire](https://www.mobafire.com/league-of-legends/champion/dr-mundo-26)
 
+### Las Actualizaciones de esta wiki tardaran, pero aun asi se haran
+
 
 
 
