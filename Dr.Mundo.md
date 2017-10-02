@@ -14,10 +14,10 @@ Capa solar, Apariencia Espiritual, Armadura de Warmog, Cota de Espinas, Placa de
 
 # Secuencia de Habilidades
 
-Q 1   3   5   7   9                                # CUCHILLA INFECTADA
-W       4                        14  15    17  18  # ARDIENTE AGONIA
-E   2           8   10    12  13                   # MASOQUISMO
-R           6          11               16         # SADISMO
+Q 1   3   5   7   9                                *CUCHILLA INFECTADA*
+W       4                        14  15    17  18  *ARDIENTE AGONIA*
+E   2           8   10    12  13                   *MASOQUISMO*
+R           6          11               16         *SADISMO*
 
 
 
