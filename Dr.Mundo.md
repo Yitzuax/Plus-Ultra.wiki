@@ -1,4 +1,4 @@
-Dr Mundo es un campeon que es facil de pokearle a principios de la partida, pero no lo subestimes un poco mas tarde del early se vuelve una bestia casi imparable, una de las cosas que fastidia a mundo es su poca movilidad, a continuacion...
+Dr Mundo es un campeon que es facil de pokearle a principios de la partida, pero no lo subestimes un poco mas tarde del early se vuelve una bestia casi imparable, una de las cosas que fastidia a mundo es su poca movilidad, a continuacion... 
 
 # Objetos De Inicio
 
@@ -14,10 +14,10 @@ Capa solar, Apariencia Espiritual, Armadura de Warmog, Cota de Espinas, Placa de
 
 # Secuencia de Habilidades
 
-Q 1   3   5   7   9                                
-W       4                        14  15    17  18  
-E   2           8   10    12  13                   
-R           6          11               16         
+Q: 1___3___5__7___9                                
+W: ______4________________________14__15____17__18  
+E: __2__________8___10___12___13                   
+R: _________6_________11_________________16         
 
 
 
